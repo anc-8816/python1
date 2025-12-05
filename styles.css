@@ -1,0 +1,74 @@
+/* 整體背景和文字風格 */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #1c1c1c;
+    color: #FFFFFF;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* 頁面頂部區域 */
+header {
+    background-color: #306998;
+    color: white;
+    text-align: center;
+    padding: 50px 0;
+    font-size: 2.5em;
+    font-weight: bold;
+}
+
+/* 主內容區 */
+.content {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.intro {
+    font-size: 1.2em;
+    margin: 20px 0;
+}
+
+/* 程式碼展示區 */
+.code {
+    background-color: #282C34;
+    color: #FFD43B;
+    padding: 20px;
+    font-family: 'Source Code Pro', monospace;
+    border-radius: 8px;
+    margin: 20px auto;
+    width: 80%;
+    text-align: left;
+    font-size: 1.1em;
+}
+
+/* 按鈕樣式 */
+.download-btn {
+    background-color: #FFD43B;
+    color: #306998;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: background-color 0.3s;
+}
+
+.download-btn:hover {
+    background-color: #FFDB58;
+}
+
+/* 動畫效果 */
+.fade-in {
+    animation: fadeIn 2s ease-in;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
